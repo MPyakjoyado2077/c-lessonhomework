@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\C#december\homework2\obj\Debug\net9.0\homework2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\C#december\homework2\obj\Debug\net9.0\homework2.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\C#december\homework2\obj\Debug\net9.0\homework2.AssemblyInfo.cs
+C:\Users\user\Desktop\C#december\homework2\obj\Debug\net9.0\homework2.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\C#december\homework2\bin\Debug\net9.0\homework2.exe
+C:\Users\user\Desktop\C#december\homework2\bin\Debug\net9.0\homework2.deps.json
+C:\Users\user\Desktop\C#december\homework2\bin\Debug\net9.0\homework2.runtimeconfig.json
+C:\Users\user\Desktop\C#december\homework2\bin\Debug\net9.0\homework2.dll
+C:\Users\user\Desktop\C#december\homework2\bin\Debug\net9.0\homework2.pdb
+C:\Users\user\Desktop\C#december\homework2\obj\Debug\net9.0\homework2.dll
+C:\Users\user\Desktop\C#december\homework2\obj\Debug\net9.0\refint\homework2.dll
+C:\Users\user\Desktop\C#december\homework2\obj\Debug\net9.0\homework2.pdb
+C:\Users\user\Desktop\C#december\homework2\obj\Debug\net9.0\homework2.genruntimeconfig.cache
+C:\Users\user\Desktop\C#december\homework2\obj\Debug\net9.0\ref\homework2.dll
